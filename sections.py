@@ -346,15 +346,12 @@ def publication_card(number, publication, *, heading_level=2, highlighted_author
             author = f"<strong>{author}</strong>"
         conjunction = "and " if name.startswith("and ") else ""
         authors.append(f"{conjunction}{author}")
-    byline = ", ".join(authors)
-    if note := publication.get("author_note"):
-        byline += f" {escape(note)}"
     badge = f" {FIRST_AUTHOR_BADGE}" if first_author else ""
     return f"""
     <article class="publication-item" id="paper-{number}" data-publication-entry>
       <p class="publication-meta">{escape(citation)}{badge}</p>
       <h{heading_level}><a href="{escape(publication['source'])}">{escape(publication['title'])}</a></h{heading_level}>
-      <p class="publication-byline">{byline}</p>
+      <p class="publication-byline">{', '.join(authors)}</p>
     </article>
     """
 

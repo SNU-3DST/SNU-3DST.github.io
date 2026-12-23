@@ -252,10 +252,20 @@ PROFESSOR = {
                 "Long-pulse sustainment of edge localized mode suppression via "
                 "integrated resonant magnetic perturbation control in KSTAR"
             ),
-            "authors": "Jong-Kyu Park",
-            "author_note": "et al.",
+            "authors": (
+                "Jong-Kyu Park, Giwook Shin, Sangkyeun Kim, Ricardo Shousha, SeongMoo Yang, "
+                "Nikolas C. Logan, Qiming Hu, Minwoo Kim, Seongjun Han, Seahyun Jo, Gwanggeun Seo, "
+                "Jekil Lee, YoungMu Jeon, Hyun-Seok Kim, Hyunsun Han, Hyungho Lee, Youngho Lee, "
+                "Sanghee Hahn, Gunyoung Park, Won-Ha Ko, Egemen Kolemen, and Joseph Snipes"
+            ),
             "citation": "Nuclear Fusion 67, 036015 (2027)",
             "source": "https://doi.org/10.1088/1741-4326/aec96e",
+        },
+        {
+            "title": "Optimizing 3D magnetic perturbations for edge instability control in the KSTAR tokamak",
+            "authors": "Jong-Kyu Park",
+            "citation": "Reviews of Modern Plasma Physics 8, 1 (2024) · Published online December 2023",
+            "source": "https://doi.org/10.1007/s41614-023-00137-0",
         },
         {
             "title": "Parametric dependencies of resonant layer responses across linear, two-fluid, drift-MHD regimes",
