@@ -169,6 +169,28 @@ RESEARCH = [
     },
 ]
 
+KSTAR_LONG_PULSE_PUBLICATION = {
+    "title": (
+        "Long-pulse sustainment of edge localized mode suppression via "
+        "integrated resonant magnetic perturbation control in KSTAR"
+    ),
+    "authors": (
+        "Jong-Kyu Park, Giwook Shin, Sangkyeun Kim, Ricardo Shousha, SeongMoo Yang, "
+        "Nikolas C. Logan, Qiming Hu, Minwoo Kim, Seongjun Han, Seahyun Jo, Gwanggeun Seo, "
+        "Jekil Lee, YoungMu Jeon, Hyun-Seok Kim, Hyunsun Han, Hyungho Lee, Youngho Lee, "
+        "Sanghee Hahn, Gunyoung Park, Won-Ha Ko, Egemen Kolemen, and Joseph Snipes"
+    ),
+    "member_authors": {
+        "sungjun-han": "Seongjun Han",
+        "seahyun-jo": "Seahyun Jo",
+        "gwang-geun-seo": "Gwanggeun Seo",
+    },
+    "year": "2027",
+    "journal": "Nuclear Fusion",
+    "citation": "Nuclear Fusion 67, 036015 (2027)",
+    "source": "https://doi.org/10.1088/1741-4326/aec96e",
+}
+
 PROFESSOR = {
     "name": "Jong-Kyu Park",
     "photo": "jong-kyu_park.webp",
@@ -247,20 +269,7 @@ PROFESSOR = {
         },
     ],
     "selected_publications": [
-        {
-            "title": (
-                "Long-pulse sustainment of edge localized mode suppression via "
-                "integrated resonant magnetic perturbation control in KSTAR"
-            ),
-            "authors": (
-                "Jong-Kyu Park, Giwook Shin, Sangkyeun Kim, Ricardo Shousha, SeongMoo Yang, "
-                "Nikolas C. Logan, Qiming Hu, Minwoo Kim, Seongjun Han, Seahyun Jo, Gwanggeun Seo, "
-                "Jekil Lee, YoungMu Jeon, Hyun-Seok Kim, Hyunsun Han, Hyungho Lee, Youngho Lee, "
-                "Sanghee Hahn, Gunyoung Park, Won-Ha Ko, Egemen Kolemen, and Joseph Snipes"
-            ),
-            "citation": "Nuclear Fusion 67, 036015 (2027)",
-            "source": "https://doi.org/10.1088/1741-4326/aec96e",
-        },
+        KSTAR_LONG_PULSE_PUBLICATION,
         {
             "title": "Optimizing 3D magnetic perturbations for edge instability control in the KSTAR tokamak",
             "authors": "Jong-Kyu Park",
@@ -1584,4 +1593,5 @@ PUBLICATIONS = [
         "citation": "2026 · arXiv:2604.10278 · Submitted to Physical Review Letters (under revision)",
         "source": "https://arxiv.org/abs/2604.10278",
     },
+    KSTAR_LONG_PULSE_PUBLICATION,
 ]
