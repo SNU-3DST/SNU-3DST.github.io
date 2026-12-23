@@ -248,10 +248,14 @@ PROFESSOR = {
     ],
     "selected_publications": [
         {
-            "title": "Optimizing 3D magnetic perturbations for edge instability control in the KSTAR tokamak",
+            "title": (
+                "Long-pulse sustainment of edge localized mode suppression via "
+                "integrated resonant magnetic perturbation control in KSTAR"
+            ),
             "authors": "Jong-Kyu Park",
-            "citation": "Reviews of Modern Plasma Physics 8, 1 (2024) · Published online December 2023",
-            "source": "https://doi.org/10.1007/s41614-023-00137-0",
+            "author_note": "et al.",
+            "citation": "Nuclear Fusion 67, 036015 (2027)",
+            "source": "https://doi.org/10.1088/1741-4326/aec96e",
         },
         {
             "title": "Parametric dependencies of resonant layer responses across linear, two-fluid, drift-MHD regimes",
@@ -525,6 +529,14 @@ PEOPLE_GROUPS = [
                 "research_group": "stellarator",
                 "email": "qpprsun1234@snu.ac.kr",
                 "photo": "jonghyuk_lee.webp",
+                "education": [("B.S. program in Nuclear Engineering", "Seoul National University", "Since 2024")],
+            },
+            {
+                "name": "Lee Seungro",
+                "slug": "seungro-lee",
+                "interest": "Peeling–ballooning mode stability and plasma rotation in tokamak pedestals",
+                "email": "sllove0321@snu.ac.kr",
+                "photo": "seungro_lee.webp",
                 "education": [("B.S. program in Nuclear Engineering", "Seoul National University", "Since 2024")],
             },
         ],
