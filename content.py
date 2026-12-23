@@ -542,7 +542,7 @@ PEOPLE_GROUPS = [
                 "education": [("B.S. program in Nuclear Engineering", "Seoul National University", "Since 2024")],
             },
             {
-                "name": "Lee Seungro",
+                "name": "Seungro Lee",
                 "slug": "seungro-lee",
                 "interest": "Peeling–ballooning mode stability and plasma rotation in tokamak pedestals",
                 "email": "sllove0321@snu.ac.kr",
